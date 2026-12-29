@@ -4,6 +4,8 @@ A local web app for tweaking Omarchy/Hyprland themes without playing guess-and-c
 
 It reads your installed themes directly from disk, renders a live frosted-glass mock of `foot` over the theme's actual wallpaper, flags conflicting blur/alpha overrides in your config, and writes changes back cleanly.
 
+![Omarchy Theme Studio preview](assets/ots-preview.jpeg)
+
 ## What it does
 
 - **Discovers user & system themes** across `~/.config/omarchy/themes`, `~/.local/share/omarchy/themes`, and `/usr/share/omarchy/themes`.
