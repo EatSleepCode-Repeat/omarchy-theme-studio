@@ -21,7 +21,7 @@ It reads your installed themes directly from disk, renders a live frosted-glass 
 ## Setup
 
 ```bash
-https://github.com/EatSleepCode-Repeat/omarchy-theme-studio.git
+git clone [https://github.com/EatSleepCode-Repeat/omarchy-theme-studio.git](https://github.com/EatSleepCode-Repeat/omarchy-theme-studio.git)
 cd omarchy-theme-studio
 
 npm install
